@@ -5,6 +5,10 @@ import "fmt"
 //类型分支
 func main() {
 	fmt.Println(sqlQuota(12))
+	var x interface{} = nil
+	var y *int = nil
+	interfaceIsNil(x)
+	interfaceIsNil(y)
 }
 
 func sqlQuota(v interface{}) string {
@@ -16,4 +20,12 @@ func sqlQuota(v interface{}) string {
 	default:
 		return ""
 	}
+}
+
+func interfaceIsNil(x interface{}) {
+	if x == nil {
+		fmt.Println("empty interface")
+		return
+	}
+	fmt.Println("non-empty interface")
 }

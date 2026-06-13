@@ -1,0 +1,19 @@
+{
+    "CN": "root",
+    "key": {
+        "algo": "rsa",
+        "size": 2048
+    },
+    "ca": {
+        "expiry": "8760h"
+    },
+    "names": [
+        {
+            "C": "CN",
+            "ST": "Hangzhou",
+            "L": "Hangzhou",
+            "O": "Bnblak",
+            "OU": "Self"
+        }
+    ]
+}

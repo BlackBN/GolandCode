@@ -18,7 +18,7 @@ func main() {
 	fmt.Println(sliceA)
 
 	// nil切片 和 空切片
-	var s1 []int
+	var s1 []int = []int{1, 2, 3}
 	// new 函数返回是指针类型，所以需要使用 * 号来解引用
 	var s4 = *new([]int)
 

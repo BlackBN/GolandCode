@@ -1,0 +1,25 @@
+{
+    "CN": "root",
+    "hosts": [
+        "localhost",
+        "127.0.0.1",
+        "admission-registry",
+        "admission-registry.waf",
+        "admission-registry.waf.svc",
+        "admission-registry.waf.svc.cluster",
+        "admission-registry.waf.svc.cluster.local"
+    ],
+    "key": {
+        "algo": "rsa",
+        "size": 2048
+    },
+    "names": [
+        {
+            "C": "CN",
+            "ST": "Hangzhou",
+            "L": "Hangzhou",
+            "O": "Bnblak",
+            "OU": "Self"
+        }
+    ]
+}
